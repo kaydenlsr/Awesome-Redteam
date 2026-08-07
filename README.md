@@ -248,6 +248,7 @@
 - 站长之家 Whois：https://whois.chinaz.com/
 - 中国万网 Whois：https://whois.aliyun.com/
 - 国际 Whois：https://who.is/
+- CC.LA：https://cc.la （国际 WHOIS/RDAP/DNS/SSL 证书查询）
 
 #### DNS数据聚合查询
 
